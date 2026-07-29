@@ -58,8 +58,8 @@
           <span class="seat seat-one">Christianity</span>
           <span class="seat seat-two">Islam</span>
           <span class="seat seat-three">Judaism</span>
-          <span class="seat seat-four">Hindu traditions</span>
-          <span class="seat seat-five">Buddhist traditions</span>
+          <span class="seat seat-four">Hinduism</span>
+          <span class="seat seat-five">Buddhism</span>
           <span class="seat seat-six">Other religions</span>
           <div class="table-disc">
             <span class="table-kicker">There is room for</span>
@@ -145,7 +145,7 @@
               data-tradition="hindu"
               tabindex="-1"
             >
-              <span>04</span> Hindu traditions
+              <span>04</span> Hinduism
             </button>
             <button
               class="tradition-tab"
@@ -157,7 +157,7 @@
               data-tradition="buddhist"
               tabindex="-1"
             >
-              <span>05</span> Buddhist traditions
+              <span>05</span> Buddhism
             </button>
             <button
               class="tradition-tab"
@@ -185,7 +185,7 @@
             <h3>Christianity</h3>
             <p class="panel-lead">
               Christians place their faith in one God and center their lives on
-              Jesus Christ—his life, death, and resurrection.
+              Jesus Christ: his life, death, and resurrection.
             </p>
             <dl class="belief-details">
               <div>
@@ -227,27 +227,46 @@
             </div>
 
             <div class="compass">
-              <button class="compass-button compass-north is-active" type="button" data-compass="ask">
+              <button
+                class="compass-button compass-north"
+                type="button"
+                data-compass="ask"
+                aria-pressed="false"
+              >
                 Ask
               </button>
-              <button class="compass-button compass-east" type="button" data-compass="listen">
+              <button
+                class="compass-button compass-east"
+                type="button"
+                data-compass="listen"
+                aria-pressed="false"
+              >
                 Listen
               </button>
-              <button class="compass-button compass-south" type="button" data-compass="difference">
+              <button
+                class="compass-button compass-south"
+                type="button"
+                data-compass="difference"
+                aria-pressed="false"
+              >
                 Difference
               </button>
-              <button class="compass-button compass-west" type="button" data-compass="act">
+              <button
+                class="compass-button compass-west"
+                type="button"
+                data-compass="act"
+                aria-pressed="false"
+              >
                 Act
               </button>
-              <div class="compass-center" aria-hidden="true">
-                <span></span>
-              </div>
+              <div class="compass-center" aria-hidden="true"></div>
+              <span class="compass-indicator" aria-hidden="true"></span>
             </div>
 
-            <div class="compass-output" aria-live="polite">
+            <div class="compass-output" aria-live="polite" hidden>
               <p class="output-label">Begin by asking</p>
               <blockquote>
-                “What does this belief or practice mean to you—not just to an observer?”
+                “What does this belief or practice mean to you, not just to an observer?”
               </blockquote>
             </div>
           </div>
@@ -270,7 +289,7 @@
             <h3 id="method-title">See. Judge. Act.</h3>
             <p>
               Dialogue becomes credible when it changes how we meet real harm.
-              This three-part practice begins with people—not assumptions.
+              This three-part practice begins with people, not assumptions.
             </p>
           </div>
 
@@ -418,7 +437,7 @@
               <span>Practice</span>
               <p>
                 Replace “What is wrong with them?” with “What history, harm, belief,
-                and power are operating here—and whose safety comes first?”
+                and power are operating here, and whose safety comes first?”
               </p>
             </div>
           </article>
@@ -515,7 +534,7 @@
             <span>Dialogue</span>
             <h3>Terrence W. Tilley</h3>
             <p>
-              <cite>“Christianity and the World Religions”</cite> — solidarity,
+              <cite>“Christianity and the World Religions”</cite>: solidarity,
               context, epistemic humility, and respect for the other as other.
             </p>
           </article>
@@ -523,7 +542,7 @@
             <span>Praxis</span>
             <h3>Justin Sands</h3>
             <p>
-              <cite>Introducing Cardinal Cardijn’s See–Judge–Act</cite> — encounter,
+              <cite>Introducing Cardinal Cardijn’s See–Judge–Act</cite>: encounter,
               discernment, and action in solidarity rather than action from a distance.
             </p>
           </article>

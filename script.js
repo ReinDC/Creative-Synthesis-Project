@@ -3,7 +3,7 @@ const traditions = {
     index: "01",
     name: "Christianity",
     lead:
-      "Christians place their faith in one God and center their lives on Jesus Christ—his life, death, and resurrection.",
+      "Christians place their faith in one God and center their lives on Jesus Christ: his life, death, and resurrection.",
     sources: "The Bible and the tradition of Christian communities",
     practices: "Prayer, worship, sacrament, service, and love of neighbor",
     gift: "Hope shaped by grace, reconciliation, and self-giving love",
@@ -12,7 +12,7 @@ const traditions = {
     index: "02",
     name: "Islam",
     lead:
-      "Muslims worship the one God—Allah in Arabic—and seek to live in faithful submission to God’s guidance.",
+      "Muslims worship the one God (Allah in Arabic) and seek to live in faithful submission to God’s guidance.",
     sources: "The Qur’an, with the Sunnah and the living work of interpretation",
     practices: "The Five Pillars: witness, prayer, almsgiving, fasting, and pilgrimage",
     gift: "Disciplined devotion, generosity, community, and trust in God",
@@ -22,24 +22,24 @@ const traditions = {
     name: "Judaism",
     lead:
       "Jewish life is shaped by covenant with the one God, a people’s long history, and the continuing interpretation of Torah.",
-    sources: "The Hebrew Bible—especially Torah—and the rabbinic tradition",
+    sources: "The Hebrew Bible, especially Torah, and the rabbinic tradition",
     practices: "Prayer, study, Sabbath, festivals, ethical action, and communal life",
     gift: "Faithful remembrance, argument as devotion, justice, and responsibility",
   },
   hindu: {
     index: "04",
-    name: "Hindu traditions",
+    name: "Hinduism",
     lead:
-      "Hindu traditions hold a rich diversity of beliefs about ultimate reality, divine presence, the self, duty, and liberation.",
+      "Hinduism holds a rich diversity of beliefs about ultimate reality, divine presence, the self, duty, and liberation.",
     sources: "The Vedas, Upanishads, Bhagavad Gita, epics, Puranas, and more",
     practices: "Devotion, worship, meditation, study, pilgrimage, service, and yoga",
     gift: "Many disciplined paths toward truth, freedom, duty, and spiritual insight",
   },
   buddhist: {
     index: "05",
-    name: "Buddhist traditions",
+    name: "Buddhism",
     lead:
-      "Buddhist traditions follow the Buddha’s teaching on suffering, its causes, and the path toward awakening and liberation.",
+      "Buddhism follows the Buddha’s teaching on suffering, its causes, and the path toward awakening and liberation.",
     sources: "Many canons and teachings, including texts such as the Dhammapada",
     practices: "Ethical conduct, meditation, wisdom, compassion, and the Eightfold Path",
     gift: "Attentive compassion, non-attachment, insight, and the easing of suffering",
@@ -48,7 +48,7 @@ const traditions = {
     index: "06",
     name: "Other religions",
     lead:
-      "The world includes many other religious and spiritual traditions—such as Sikhism, Jainism, the Bahá’í Faith, Shinto, Indigenous traditions, and others—each with its own identity.",
+      "The world includes many other religious and spiritual traditions, such as Sikhism, Jainism, the Bahá’í Faith, Shinto, Indigenous traditions, and others. Each has its own identity.",
     sources: "Distinct scriptures, oral traditions, teachings, and community wisdom",
     practices: "Prayer, meditation, ritual, service, pilgrimage, ethical living, and communal memory",
     gift: "Further ways of understanding faith, identity, responsibility, and the sacred",
@@ -58,7 +58,7 @@ const traditions = {
 const compassDirections = {
   ask: {
     label: "Begin by asking",
-    text: "“What does this belief or practice mean to you—not just to an observer?”",
+    text: "“What does this belief or practice mean to you, not just to an observer?”",
   },
   listen: {
     label: "Listen to understand",
@@ -77,7 +77,7 @@ const compassDirections = {
 const conversationPrompts = [
   "What hope from your tradition helps you remain open when trust is difficult?",
   "Which practice has shaped how you care for someone outside your community?",
-  "What do people often misunderstand about your beliefs—or about your questions?",
+  "What do people often misunderstand about your beliefs or about your questions?",
   "Where does your tradition ask you to protect another person’s dignity?",
   "What difference between us should be understood rather than solved?",
   "What act of justice could we begin together this week?",
@@ -95,7 +95,7 @@ const methodSteps = {
     verb: "Judge / discern",
     title: "Test the moment against dignity.",
     body:
-      "Ask what conscience, faith, human rights, and the common good demand. Discern with the affected person—not over them. A joke stops being harmless when it makes someone’s belonging conditional.",
+      "Ask what conscience, faith, human rights, and the common good demand. Discern with the affected person, not over them. A joke stops being harmless when it makes someone’s belonging conditional.",
     question: "Which response protects dignity without creating another target?",
   },
   act: {
@@ -103,7 +103,7 @@ const methodSteps = {
     title: "Move in solidarity, not as a savior.",
     body:
       "Interrupt the mockery without humiliating anyone. Check in privately, follow the classmate’s lead, and help create a safer conversation with clear boundaries and accountable support.",
-    question: "What changes the conditions—not only this single moment?",
+    question: "What changes the conditions, not only this single moment?",
   },
 };
 
@@ -115,7 +115,7 @@ const issues = {
     body:
       "Religion can be entangled with violence, but so can nationalism, political power, fear, inequality, and secular ideologies. Honest peacemaking condemns harm without reducing whole communities to a single cause or stereotype.",
     practice:
-      "Replace “What is wrong with them?” with “What history, harm, belief, and power are operating here—and whose safety comes first?”",
+      "Replace “What is wrong with them?” with “What history, harm, belief, and power are operating here, and whose safety comes first?”",
   },
   racism: {
     label: "Shared work 02",
@@ -133,7 +133,7 @@ const issues = {
     body:
       "Climate harm crosses religious and national borders, yet its heaviest burdens fall on vulnerable communities. Stewardship joins reverence with responsibility: care for creation, human dignity, and future generations belong together.",
     practice:
-      "Choose one local effort—energy, food, transport, disaster readiness, or habitat—and invite different faith communities to contribute their own reasons and resources.",
+      "Choose one local effort involving energy, food, transport, disaster readiness, or habitat, and invite different faith communities to contribute their own reasons and resources.",
   },
 };
 
@@ -276,17 +276,59 @@ supportArrowKeys(traditionTabs, renderTradition);
 
 const compassButtons = [...document.querySelectorAll(".compass-button")];
 const compassOutput = document.querySelector(".compass-output");
+const compassCard = document.querySelector(".compass-card");
+const compass = document.querySelector(".compass");
 
 compassButtons.forEach((button) => {
   button.addEventListener("click", () => {
     const data = compassDirections[button.dataset.compass];
-    if (!data || !compassOutput) return;
+    if (!data || !compassOutput || !compassCard || !compass) return;
 
-    compassButtons.forEach((item) => item.classList.toggle("is-active", item === button));
+    const isFirstSelection = !compassCard.classList.contains("has-selection");
+    const startingBox = isFirstSelection ? compass.getBoundingClientRect() : null;
+
+    compassButtons.forEach((item) => {
+      const isActive = item === button;
+      item.classList.toggle("is-active", isActive);
+      item.setAttribute("aria-pressed", String(isActive));
+    });
+
+    compassCard.classList.add("has-selection");
+    compassOutput.hidden = false;
+    compass.dataset.direction = button.dataset.compass;
     compassOutput.innerHTML = `
       <p class="output-label">${data.label}</p>
       <blockquote>${data.text}</blockquote>
     `;
+
+    if (
+      startingBox &&
+      typeof compass.animate === "function" &&
+      !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      const endingBox = compass.getBoundingClientRect();
+      const offsetX = startingBox.left - endingBox.left;
+      const offsetY = startingBox.top - endingBox.top;
+      const scale = startingBox.width / endingBox.width;
+
+      compass.animate(
+        [
+          {
+            transform: `translate(${offsetX}px, ${offsetY}px) scale(${scale})`,
+            transformOrigin: "center",
+          },
+          {
+            transform: "translate(0, 0) scale(1)",
+            transformOrigin: "center",
+          },
+        ],
+        {
+          duration: 650,
+          easing: "cubic-bezier(0.22, 1, 0.36, 1)",
+        },
+      );
+    }
+
     compassOutput.classList.remove("panel-swap");
     requestAnimationFrame(() => compassOutput.classList.add("panel-swap"));
   });

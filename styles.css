@@ -799,6 +799,15 @@ h2 em {
   padding: clamp(1.5rem, 3vw, 2.5rem);
 }
 
+.compass-card:not(.has-selection) {
+  grid-template-columns: 1fr;
+}
+
+.compass-card:not(.has-selection) .compass {
+  width: min(100%, 31rem);
+  grid-column: 1 / -1;
+}
+
 .card-heading {
   display: flex;
   grid-column: 1 / -1;
@@ -830,6 +839,7 @@ h2 em {
   justify-self: center;
   border: 1px solid var(--line);
   border-radius: 50%;
+  transition: width 650ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .compass::before,
@@ -868,11 +878,42 @@ h2 em {
   transform: translate(-50%, -50%);
 }
 
-.compass-center span {
+.compass-indicator {
+  position: absolute;
+  top: var(--indicator-top, 50%);
+  left: var(--indicator-left, 50%);
+  z-index: 3;
   width: 0.8rem;
   aspect-ratio: 1;
   border-radius: 50%;
   background: var(--coral);
+  box-shadow:
+    0 0 0 0.45rem rgba(239, 91, 63, 0.12),
+    0 8px 16px rgba(184, 59, 41, 0.24);
+  transform: translate(-50%, -50%);
+  transition:
+    top 700ms cubic-bezier(0.34, 1.56, 0.64, 1),
+    left 700ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.compass[data-direction="ask"] {
+  --indicator-top: 9%;
+  --indicator-left: 50%;
+}
+
+.compass[data-direction="listen"] {
+  --indicator-top: 50%;
+  --indicator-left: 91%;
+}
+
+.compass[data-direction="difference"] {
+  --indicator-top: 91%;
+  --indicator-left: 50%;
+}
+
+.compass[data-direction="act"] {
+  --indicator-top: 50%;
+  --indicator-left: 9%;
 }
 
 .compass-button {
@@ -922,6 +963,7 @@ h2 em {
   align-self: center;
   padding: 1.5rem 0 1.5rem 1.2rem;
   border-left: 1px solid var(--line);
+  animation: compass-copy-enter 520ms 150ms both cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .output-label {
@@ -1594,6 +1636,17 @@ h2 em {
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@keyframes compass-copy-enter {
+  from {
+    opacity: 0;
+    transform: translateX(1rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
   }
 }
 
