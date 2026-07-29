@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Keep the Table Wide: an original interactive composition on faith, interreligious dialogue, and respect."
+    />
+    <title>Keep the Table Wide | Faith in Common</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to the composition</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Faith in Common, back to top">
+        <span class="wordmark-mark" aria-hidden="true"></span>
+        <span>Faith in Common</span>
+      </a>
+
+      <button
+        class="menu-button"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-navigation"
+      >
+        <span class="menu-label">Menu</span>
+        <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+
+      <nav id="site-navigation" class="site-nav" aria-label="Main navigation">
+        <a href="#belief">Belief</a>
+        <a href="#dialogue">Dialogue</a>
+        <a href="#action">Action</a>
+        <a class="nav-cta" href="#covenant">Make a promise</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">An original composition on faith, dialogue &amp; respect</p>
+          <h1 id="hero-title">Keep the<br /><em>table</em> wide.</h1>
+          <p class="hero-intro">
+            Faith gives us somewhere to stand. Dialogue teaches us not to stand
+            alone. Respect makes room for every person to arrive whole.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#belief">Take a seat</a>
+            <a class="text-link" href="#dialogue">Practice dialogue <span aria-hidden="true">↘</span></a>
+          </div>
+        </div>
+
+        <div class="table-scene" aria-hidden="true">
+          <span class="orbit-line"></span>
+          <span class="seat seat-one">Christianity</span>
+          <span class="seat seat-two">Islam</span>
+          <span class="seat seat-three">Judaism</span>
+          <span class="seat seat-four">Hindu traditions</span>
+          <span class="seat seat-five">Buddhist traditions</span>
+          <span class="seat seat-six">Confucian tradition</span>
+          <div class="table-disc">
+            <span class="table-kicker">There is room for</span>
+            <strong>conviction<br />and curiosity.</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="manifesto" aria-labelledby="manifesto-title">
+        <p class="section-number">01 / THE POSTURE</p>
+        <div class="manifesto-copy">
+          <h2 id="manifesto-title">
+            I do not need to make your faith smaller<br />
+            <em>to hold mine deeply.</em>
+          </h2>
+          <div class="manifesto-notes">
+            <p>
+              Faith in God can anchor conscience, hope, and service. Faith in one
+              another can make cooperation possible before agreement is complete.
+            </p>
+            <p>
+              Respect is not pretending that every belief is the same. It is
+              protecting the dignity of people whose beliefs are genuinely different.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="belief-section section-shell" id="belief" aria-labelledby="belief-title">
+        <div class="section-heading">
+          <p class="section-number">02 / MEET THE DIFFERENCE</p>
+          <h2 id="belief-title">Not one story.<br /><em>Six doors.</em></h2>
+          <p>
+            A tradition is more than a symbol or a column in a chart. Begin with a
+            careful first look, then let real people describe their own faith.
+          </p>
+        </div>
+
+        <div class="tradition-explorer">
+          <div class="tradition-list" role="tablist" aria-label="Explore religious traditions">
+            <button
+              class="tradition-tab is-active"
+              id="tab-christianity"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-controls="tradition-panel"
+              data-tradition="christianity"
+            >
+              <span>01</span> Christianity
+            </button>
+            <button
+              class="tradition-tab"
+              id="tab-islam"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="tradition-panel"
+              data-tradition="islam"
+              tabindex="-1"
+            >
+              <span>02</span> Islam
+            </button>
+            <button
+              class="tradition-tab"
+              id="tab-judaism"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="tradition-panel"
+              data-tradition="judaism"
+              tabindex="-1"
+            >
+              <span>03</span> Judaism
+            </button>
+            <button
+              class="tradition-tab"
+              id="tab-hindu"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="tradition-panel"
+              data-tradition="hindu"
+              tabindex="-1"
+            >
+              <span>04</span> Hindu traditions
+            </button>
+            <button
+              class="tradition-tab"
+              id="tab-buddhist"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="tradition-panel"
+              data-tradition="buddhist"
+              tabindex="-1"
+            >
+              <span>05</span> Buddhist traditions
+            </button>
+            <button
+              class="tradition-tab"
+              id="tab-confucian"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="tradition-panel"
+              data-tradition="confucian"
+              tabindex="-1"
+            >
+              <span>06</span> Confucian tradition
+            </button>
+          </div>
+
+          <article
+            class="tradition-panel"
+            id="tradition-panel"
+            role="tabpanel"
+            aria-live="polite"
+            aria-labelledby="tab-christianity"
+          >
+            <div class="panel-index" aria-hidden="true">01</div>
+            <p class="panel-label">A careful beginning</p>
+            <h3>Christianity</h3>
+            <p class="panel-lead">
+              Christians place their faith in one God and center their lives on
+              Jesus Christ—his life, death, and resurrection.
+            </p>
+            <dl class="belief-details">
+              <div>
+                <dt>Sacred sources</dt>
+                <dd>The Bible and the tradition of Christian communities</dd>
+              </div>
+              <div>
+                <dt>Practices to notice</dt>
+                <dd>Prayer, worship, sacrament, service, and love of neighbor</dd>
+              </div>
+              <div>
+                <dt>A gift for the table</dt>
+                <dd>Hope shaped by grace, reconciliation, and self-giving love</dd>
+              </div>
+            </dl>
+            <p class="panel-note">
+              This is an introduction, not a definition. Every tradition contains
+              many communities, interpretations, and lived experiences.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="dialogue-section" id="dialogue" aria-labelledby="dialogue-title">
+        <div class="dialogue-intro section-shell">
+          <p class="section-number section-number-light">03 / THE WORK BETWEEN US</p>
+          <h2 id="dialogue-title">Dialogue is not a debate<br />with softer chairs.</h2>
+          <p>
+            It is a disciplined encounter: speak from conviction, listen with
+            humility, name real differences, and seek the good together.
+          </p>
+        </div>
+
+        <div class="dialogue-workbench section-shell">
+          <div class="compass-card">
+            <div class="card-heading">
+              <p>Conversation compass</p>
+              <span>Choose a direction</span>
+            </div>
+
+            <div class="compass">
+              <button class="compass-button compass-north is-active" type="button" data-compass="ask">
+                Ask
+              </button>
+              <button class="compass-button compass-east" type="button" data-compass="listen">
+                Listen
+              </button>
+              <button class="compass-button compass-south" type="button" data-compass="difference">
+                Difference
+              </button>
+              <button class="compass-button compass-west" type="button" data-compass="act">
+                Act
+              </button>
+              <div class="compass-center" aria-hidden="true">
+                <span></span>
+              </div>
+            </div>
+
+            <div class="compass-output" aria-live="polite">
+              <p class="output-label">Begin by asking</p>
+              <blockquote>
+                “What does this belief or practice mean to you—not just to an observer?”
+              </blockquote>
+            </div>
+          </div>
+
+          <div class="prompt-card">
+            <p class="prompt-kicker">A question for the table</p>
+            <p class="prompt-question" aria-live="polite">
+              What hope from your tradition helps you remain open when trust is difficult?
+            </p>
+            <button class="prompt-button" type="button">
+              Draw another question <span aria-hidden="true">↻</span>
+            </button>
+            <p class="prompt-count">Card <span>1</span> of 6</p>
+          </div>
+        </div>
+
+        <div class="method section-shell" aria-labelledby="method-title">
+          <div class="method-copy">
+            <p class="section-tag">A method for moving together</p>
+            <h3 id="method-title">See. Judge. Act.</h3>
+            <p>
+              Dialogue becomes credible when it changes how we meet real harm.
+              This three-part practice begins with people—not assumptions.
+            </p>
+          </div>
+
+          <div class="method-lab">
+            <div class="scenario">
+              <span>Campus scenario</span>
+              <p>
+                A classmate is mocked for wearing religious clothing. The comment
+                is dismissed as “just a joke.”
+              </p>
+            </div>
+
+            <div class="method-tabs" role="tablist" aria-label="See, Judge, Act method">
+              <button
+                id="method-see"
+                class="method-tab is-active"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                aria-controls="method-panel"
+                data-method="see"
+              >
+                <span>01</span> See
+              </button>
+              <button
+                id="method-judge"
+                class="method-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="method-panel"
+                data-method="judge"
+                tabindex="-1"
+              >
+                <span>02</span> Judge
+              </button>
+              <button
+                id="method-act"
+                class="method-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="method-panel"
+                data-method="act"
+                tabindex="-1"
+              >
+                <span>03</span> Act
+              </button>
+            </div>
+
+            <div
+              class="method-panel"
+              id="method-panel"
+              role="tabpanel"
+              aria-labelledby="method-see"
+              aria-live="polite"
+            >
+              <p class="method-verb">See / listen</p>
+              <h4>Stay with the person’s reality.</h4>
+              <p>
+                Notice who was harmed, who had power, who stayed silent, and what
+                assumptions were made. Ask the classmate what they experienced and
+                what support they want. Do not decide for them.
+              </p>
+              <p class="method-question">
+                What can you learn that is unavailable from a distance?
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="action-section section-shell" id="action" aria-labelledby="action-title">
+        <div class="section-heading action-heading">
+          <p class="section-number">04 / COMMON GROUND, REAL GROUND</p>
+          <h2 id="action-title">Belief becomes<br /><em>neighbor.</em></h2>
+          <p>
+            Shared action does not erase different reasons for acting. It turns
+            solidarity into a meeting place.
+          </p>
+        </div>
+
+        <div class="issue-switcher">
+          <div class="issue-nav" role="tablist" aria-label="Explore issues for shared action">
+            <button
+              id="issue-peace"
+              class="issue-tab is-active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-controls="issue-panel"
+              data-issue="peace"
+            >
+              <span>01</span>
+              <strong>Peace beyond labels</strong>
+              <small>Complexity · humility · repair</small>
+            </button>
+            <button
+              id="issue-racism"
+              class="issue-tab"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="issue-panel"
+              data-issue="racism"
+              tabindex="-1"
+            >
+              <span>02</span>
+              <strong>Racism without borders</strong>
+              <small>Dignity · participation · solidarity</small>
+            </button>
+            <button
+              id="issue-climate"
+              class="issue-tab"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="issue-panel"
+              data-issue="climate"
+              tabindex="-1"
+            >
+              <span>03</span>
+              <strong>Our common home</strong>
+              <small>Stewardship · justice · urgency</small>
+            </button>
+          </div>
+
+          <article
+            class="issue-panel"
+            id="issue-panel"
+            role="tabpanel"
+            aria-labelledby="issue-peace"
+            aria-live="polite"
+          >
+            <p class="issue-word" aria-hidden="true">PEACE</p>
+            <p class="panel-label">Shared work 01</p>
+            <h3>Refuse the easy enemy.</h3>
+            <p>
+              Religion can be entangled with violence, but so can nationalism,
+              political power, fear, inequality, and secular ideologies. Honest
+              peacemaking condemns harm without reducing whole communities to a
+              single cause or stereotype.
+            </p>
+            <div class="issue-practice">
+              <span>Practice</span>
+              <p>
+                Replace “What is wrong with them?” with “What history, harm, belief,
+                and power are operating here—and whose safety comes first?”
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="covenant-section" id="covenant" aria-labelledby="covenant-title">
+        <div class="covenant-inner section-shell">
+          <div class="covenant-heading">
+            <p class="section-number section-number-light">05 / A SMALL COVENANT</p>
+            <h2 id="covenant-title">Make room<br /><em>on purpose.</em></h2>
+            <p>
+              Choose the promises you are ready to carry into your next conversation.
+              Your choices stay only on this device.
+            </p>
+          </div>
+
+          <div class="covenant-card">
+            <div class="promise-list">
+              <label class="promise">
+                <input type="checkbox" value="curiosity" />
+                <span class="custom-check" aria-hidden="true"></span>
+                <span>
+                  <strong>I will ask before I assume.</strong>
+                  <small>I will let people name their own beliefs and experiences.</small>
+                </span>
+              </label>
+              <label class="promise">
+                <input type="checkbox" value="difference" />
+                <span class="custom-check" aria-hidden="true"></span>
+                <span>
+                  <strong>I will not flatten real differences.</strong>
+                  <small>Respect does not require pretending that every claim agrees.</small>
+                </span>
+              </label>
+              <label class="promise">
+                <input type="checkbox" value="dignity" />
+                <span class="custom-check" aria-hidden="true"></span>
+                <span>
+                  <strong>I will defend dignity before winning.</strong>
+                  <small>No person becomes disposable because a conversation is difficult.</small>
+                </span>
+              </label>
+              <label class="promise">
+                <input type="checkbox" value="action" />
+                <span class="custom-check" aria-hidden="true"></span>
+                <span>
+                  <strong>I will turn listening into shared action.</strong>
+                  <small>Solidarity becomes real in what we repair together.</small>
+                </span>
+              </label>
+            </div>
+
+            <div class="covenant-progress">
+              <div>
+                <p><span class="promise-count">0</span> / 4</p>
+                <span>promises chosen</span>
+              </div>
+              <div
+                class="progress-track"
+                role="progressbar"
+                aria-valuemin="0"
+                aria-valuemax="4"
+                aria-valuenow="0"
+                aria-label="Promises chosen"
+              >
+                <span class="progress-fill"></span>
+              </div>
+              <p class="covenant-message" aria-live="polite">
+                A wide table begins with one deliberate choice.
+              </p>
+              <button class="reset-promises" type="button">Reset choices</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing" aria-labelledby="closing-title">
+        <p>Faith in God. Faith in one another.</p>
+        <h2 id="closing-title">
+          The table is not complete<br />
+          <em>until dignity has a seat.</em>
+        </h2>
+        <a class="button button-dark" href="#top">Return to the beginning ↑</a>
+      </section>
+
+      <section class="sources section-shell" aria-labelledby="sources-title">
+        <div>
+          <p class="section-number">REFERENCE NOTES</p>
+          <h2 id="sources-title">Ideas in conversation</h2>
+        </div>
+        <div class="source-grid">
+          <article>
+            <span>Dialogue</span>
+            <h3>Terrence W. Tilley</h3>
+            <p>
+              <cite>“Christianity and the World Religions”</cite> — solidarity,
+              context, epistemic humility, and respect for the other as other.
+            </p>
+          </article>
+          <article>
+            <span>Praxis</span>
+            <h3>Justin Sands</h3>
+            <p>
+              <cite>Introducing Cardinal Cardijn’s See–Judge–Act</cite> — encounter,
+              discernment, and action in solidarity rather than action from a distance.
+            </p>
+          </article>
+          <article>
+            <span>Social teaching</span>
+            <h3>Key Principles of CST</h3>
+            <p>
+              Human dignity, common good, participation, solidarity, peace, and
+              stewardship of creation.
+            </p>
+          </article>
+          <article>
+            <span>Religion &amp; violence</span>
+            <h3>Cavanaugh, Armstrong &amp; Gutting</h3>
+            <p>
+              Contrasting arguments that caution against both simplistic innocence
+              and simplistic blame when belief, power, history, and violence meet.
+            </p>
+          </article>
+          <article>
+            <span>Shared concerns</span>
+            <h3>Hoskin &amp; Meyer</h3>
+            <p>
+              Racism and climate crisis as global realities that call for dignity,
+              responsibility, and action beyond borders.
+            </p>
+          </article>
+          <article>
+            <span>Religious literacy</span>
+            <h3>World Religions Chart</h3>
+            <p>
+              Used as a starting reference for six traditions, with added care not
+              to reduce diverse living faiths to a single summary.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark wordmark-footer" href="#top">
+        <span class="wordmark-mark" aria-hidden="true"></span>
+        <span>Faith in Common</span>
+      </a>
+      <p>An original local composition for learning, listening, and living together.</p>
+      <p>HTML · CSS · JavaScript</p>
+    </footer>
+  </body>
+</html>
