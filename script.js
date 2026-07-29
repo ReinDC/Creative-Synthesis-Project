@@ -44,14 +44,14 @@ const traditions = {
     practices: "Ethical conduct, meditation, wisdom, compassion, and the Eightfold Path",
     gift: "Attentive compassion, non-attachment, insight, and the easing of suffering",
   },
-  confucian: {
+  other: {
     index: "06",
-    name: "Confucian tradition",
+    name: "Other religions",
     lead:
-      "Confucian tradition cultivates humane character and social harmony through right relationships, learning, and moral practice.",
-    sources: "The Analects and the classical Confucian texts",
-    practices: "Study, ritual propriety, self-cultivation, family duty, and public ethics",
-    gift: "Relational responsibility, education, integrity, and care for the common order",
+      "The world includes many other religious and spiritual traditions—such as Sikhism, Jainism, the Bahá’í Faith, Shinto, Indigenous traditions, and others—each with its own identity.",
+    sources: "Distinct scriptures, oral traditions, teachings, and community wisdom",
+    practices: "Prayer, meditation, ritual, service, pilgrimage, ethical living, and communal memory",
+    gift: "Further ways of understanding faith, identity, responsibility, and the sacred",
   },
 };
 
